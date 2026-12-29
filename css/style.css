@@ -84,10 +84,6 @@ a {
 /* ******************************************** */
 /* ******************************************** */
 
-.link {
-    color: rgb(0, 0, 183);
-}
-
 #datetime {
     font-weight: 100;
     font-size: 1rem;
@@ -108,6 +104,9 @@ a {
     font-variant-numeric: tabular-nums;
 }
 
+.link {
+    color: rgb(0, 0, 183);
+}
 
 .test_wrapper {
     display: grid;
