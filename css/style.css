@@ -14,6 +14,7 @@
 body::-webkit-scrollbar {
     display: none;
   }
+
   /* Hide scrollbar for IE, Edge and Firefox */
 body {
     -ms-overflow-style: none;  /* IE and Edge */
@@ -24,7 +25,7 @@ body {
 ::selection {
     background: rgb(255, 255, 255);
   }
-  /* Text highlighting Firefox */
+/* Text highlighting Firefox */
 ::-moz-selection {
     background: rgb(255, 255, 255);
   }
@@ -77,6 +78,14 @@ a {
   src: url("/fonts/areal/ABCArealSemiMonoVariable.woff2");
   font-weight: 100 900;
   font-style: normal;
+}
+
+
+/* ******************************************** */
+/* ******************************************** */
+
+.link {
+    color: rgb(0, 0, 183);
 }
 
 #datetime {
